@@ -11,7 +11,7 @@
 | SQLite amalgamation (사용자 사전·학습) | 3.52.0 | 공개 도메인 | `third_party/sqlite3/{sqlite3.c, sqlite3.h, sqlite3ext.h}`, 출처 기록 `third_party/sqlite3/README.txt` | npm `sqlite3@6.0.1` 안의 `deps/sqlite-autoconf-3520000.tar.gz` (sqlite.org 의 공식 amalgamation). 샌드박스에서 sqlite.org 가 막혀 있어 이 경로 사용 |
 | Mozc 오픈소스 사전 (`dictionary_oss`, 기본 사전 `base.dic` 의 원본) | 커밋 `183f4c761ca8b20e791ba32e1a73a67361480b7b` | Mozc: BSD 3-Clause. 사전 데이터는 IPAdic (NAIST) / ICOT / 오키나와 사전 고지문이 붙는다 (아래) | `dict/src/dictionary00.txt ~ 09.txt`, `dict/src/id.def`, 고지문 `dict/src/README_mozc_dictionary_oss.txt`, `dict/src/LICENSE_mozc.txt` | https://github.com/google/mozc `src/data/dictionary_oss/` |
 | Mozc 오픈소스 연접 비용·품사 정의 (`connection_single_column.txt`, `id.def`, 문장 변환용 `conn.bin` 의 원본) | 커밋 `183f4c761ca8b20e791ba32e1a73a67361480b7b` | 위 Mozc 사전과 같은 폴더의 자료: Mozc BSD 3-Clause 와 아래 고지문 | `dict/src/connection_single_column.part00.txt`, `part01.txt` (원본 한 파일을 줄 경계에서 둘로 나눔), `dict/src/id.def` | https://github.com/google/mozc `src/data/dictionary_oss/` |
-| libhangul 한자 사전 (`hanja.txt`) 과 특수문자 표 (`mssymbol.txt`) (한국어 모드 한자 변환, Phase 18) | 받은 커밋 해시는 기록하지 못함 (2026-12) | BSD 3-Clause (Copyright (c) 2005-2014 Choe Hwanjin). 전문은 각 파일 머리말에 있다 | `dict/hanja.txt`, `dict/mssymbol.txt` (사용자 승인 뒤에 둔다) | https://github.com/libhangul/libhangul `data/hanja/` |
+| libhangul 한자 사전 (`hanja.txt`) 과 특수문자 표 (`mssymbol.txt`) (한국어 모드 한자 변환, Phase 18) | 받은 커밋 해시는 기록하지 못함 (2026-12) | BSD 3-Clause (Copyright (c) 2005-2014 Choe Hwanjin). 전문은 각 파일 머리말에 있다 | `dict/hanja.txt`, `dict/mssymbol.txt` (사용자 승인 2026-12-07, 0.10.0 배포 ZIP 의 `dict\` 에 포함) | https://github.com/libhangul/libhangul `data/hanja/` |
 
 ## 해시
 
