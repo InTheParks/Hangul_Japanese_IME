@@ -1,0 +1,6 @@
+# UTF-8(BOM 없음), 탭 구분. '#' 주석. 첫 유효 줄은 헤더. status: confirmed / assumed / reject
+# 받침 ㄴㅁㅇ 은 모두 ん (결정 13, A-06 변경, 사용자 결정 2026-11-23)
+final	kana	status
+ㄴ	ん	confirmed
+ㅁ	ん	confirmed
+ㅇ	ん	confirmed

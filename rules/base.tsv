@@ -1,0 +1,105 @@
+# UTF-8(BOM 없음), 탭 구분. '#' 주석. 첫 유효 줄은 헤더. status: confirmed / assumed / reject
+# 출처: RULES_BASE_INPUT.md A·B·D·F (결정 14~19). ㅜ=ㅡ 별칭(결정 15), ㅐ=ㅔ(D), 어 거부(R-1, 2026-12-05)
+onset	vowel	kana	status	note
+ㅇ	ㅏ	あ	confirmed	A
+ㅇ	ㅣ	い	confirmed	A
+ㅇ	ㅜ	う	confirmed	A
+ㅇ	ㅡ	う	confirmed	ㅜ=ㅡ (결정 15)
+ㅇ	ㅔ	え	confirmed	A
+ㅇ	ㅐ	え	confirmed	ㅐ=ㅔ (D)
+ㅇ	ㅗ	お	confirmed	A
+ㅇ	ㅓ	-	reject	R-1: 어 거부 (사용자 2026-12-05, 결정 18 의 어=お 대체). 워=を 는 ㅇㅝ
+ㅇ	ㅑ	や	confirmed	A 원문 추가 매핑(야유요)
+ㅇ	ㅠ	ゆ	confirmed	A 원문 추가 매핑(야유요)
+ㅇ	ㅛ	よ	confirmed	A 원문 추가 매핑(야유요)
+ㅇ	ㅘ	わ	confirmed	A 와 (ㅇ+ㅗ+ㅏ)
+ㅇ	ㅝ	を	confirmed	A 워 (ㅇ+ㅜ+ㅓ) 원문 추가 매핑
+ㅋ	ㅏ	か	confirmed	A/B
+ㅋ	ㅣ	き	confirmed	A/B
+ㅋ	ㅜ	く	confirmed	A/B
+ㅋ	ㅡ	く	confirmed	ㅜ=ㅡ (결정 15)
+ㅋ	ㅔ	け	confirmed	A/B
+ㅋ	ㅐ	け	confirmed	ㅐ=ㅔ (D)
+ㅋ	ㅗ	こ	confirmed	A/B
+ㅅ	ㅏ	さ	confirmed	A/B
+ㅅ	ㅣ	し	confirmed	A/B
+ㅅ	ㅜ	す	confirmed	A/B
+ㅅ	ㅡ	す	confirmed	ㅜ=ㅡ (결정 15)
+ㅅ	ㅔ	せ	confirmed	A/B
+ㅅ	ㅐ	せ	confirmed	ㅐ=ㅔ (D)
+ㅅ	ㅗ	そ	confirmed	A/B
+ㄴ	ㅏ	な	confirmed	A/B
+ㄴ	ㅣ	に	confirmed	A/B
+ㄴ	ㅜ	ぬ	confirmed	A/B
+ㄴ	ㅡ	ぬ	confirmed	ㅜ=ㅡ (결정 15)
+ㄴ	ㅔ	ね	confirmed	A/B
+ㄴ	ㅐ	ね	confirmed	ㅐ=ㅔ (D)
+ㄴ	ㅗ	の	confirmed	A/B
+ㅎ	ㅏ	は	confirmed	A/B
+ㅎ	ㅣ	ひ	confirmed	A/B
+ㅎ	ㅜ	ふ	confirmed	A/B
+ㅎ	ㅡ	ふ	confirmed	ㅜ=ㅡ (결정 15)
+ㅎ	ㅔ	へ	confirmed	A/B
+ㅎ	ㅐ	へ	confirmed	ㅐ=ㅔ (D)
+ㅎ	ㅗ	ほ	confirmed	A/B
+ㅁ	ㅏ	ま	confirmed	A/B
+ㅁ	ㅣ	み	confirmed	A/B
+ㅁ	ㅜ	む	confirmed	A/B
+ㅁ	ㅡ	む	confirmed	ㅜ=ㅡ (결정 15)
+ㅁ	ㅔ	め	confirmed	A/B
+ㅁ	ㅐ	め	confirmed	ㅐ=ㅔ (D)
+ㅁ	ㅗ	も	confirmed	A/B
+ㄹ	ㅏ	ら	confirmed	A/B
+ㄹ	ㅣ	り	confirmed	A/B
+ㄹ	ㅜ	る	confirmed	A/B
+ㄹ	ㅡ	る	confirmed	ㅜ=ㅡ (결정 15)
+ㄹ	ㅔ	れ	confirmed	A/B
+ㄹ	ㅐ	れ	confirmed	ㅐ=ㅔ (D)
+ㄹ	ㅗ	ろ	confirmed	A/B
+ㄱ	ㅏ	が	confirmed	A/B
+ㄱ	ㅣ	ぎ	confirmed	A/B
+ㄱ	ㅜ	ぐ	confirmed	A/B
+ㄱ	ㅡ	ぐ	confirmed	ㅜ=ㅡ (결정 15)
+ㄱ	ㅔ	げ	confirmed	A/B
+ㄱ	ㅐ	げ	confirmed	ㅐ=ㅔ (D)
+ㄱ	ㅗ	ご	confirmed	A/B
+ㅈ	ㅏ	ざ	confirmed	A/B
+ㅈ	ㅣ	じ	confirmed	A/B
+ㅈ	ㅜ	ず	confirmed	A/B
+ㅈ	ㅡ	ず	confirmed	ㅜ=ㅡ (결정 15)
+ㅈ	ㅔ	ぜ	confirmed	A/B
+ㅈ	ㅐ	ぜ	confirmed	ㅐ=ㅔ (D)
+ㅈ	ㅗ	ぞ	confirmed	A/B
+ㅂ	ㅏ	ば	confirmed	A/B
+ㅂ	ㅣ	び	confirmed	A/B
+ㅂ	ㅜ	ぶ	confirmed	A/B
+ㅂ	ㅡ	ぶ	confirmed	ㅜ=ㅡ (결정 15)
+ㅂ	ㅔ	べ	confirmed	A/B
+ㅂ	ㅐ	べ	confirmed	ㅐ=ㅔ (D)
+ㅂ	ㅗ	ぼ	confirmed	A/B
+ㅍ	ㅏ	ぱ	confirmed	A/B
+ㅍ	ㅣ	ぴ	confirmed	A/B
+ㅍ	ㅜ	ぷ	confirmed	A/B
+ㅍ	ㅡ	ぷ	confirmed	ㅜ=ㅡ (결정 15)
+ㅍ	ㅔ	ぺ	confirmed	A/B
+ㅍ	ㅐ	ぺ	confirmed	ㅐ=ㅔ (D)
+ㅍ	ㅗ	ぽ	confirmed	A/B
+ㅌ	ㅏ	た	confirmed	A
+ㅌ	ㅔ	て	confirmed	A
+ㅌ	ㅐ	て	confirmed	ㅐ=ㅔ (D)
+ㅌ	ㅗ	と	confirmed	A
+ㄷ	ㅏ	だ	confirmed	B
+ㄷ	ㅔ	で	confirmed	B
+ㄷ	ㅐ	で	confirmed	ㅐ=ㅔ (D)
+ㄷ	ㅗ	ど	confirmed	B
+ㅊ	ㅣ	ち	confirmed	A
+ㅊ	ㅡ	つ	confirmed	A 츠 (원문 추가 매핑)
+ㅊ	ㅜ	つ	confirmed	추 = 츠 (ㅜ=ㅡ 별칭, 2026-11-24 사용자 결정)
+ㅉ	ㅣ	ぢ	confirmed	B 찌 (사용자 지정, 결정 16)
+ㅉ	ㅜ	づ	confirmed	B 쭈 (사용자 지정)
+ㅉ	ㅡ	づ	confirmed	B 쯔 (사용자 지정)
+ㅊ	ㅏ	-	reject	D: 차 거부 (원문 §6.2 에서 -, 챠로 입력)
+ㅌ	ㅣ	-	reject	D: 티·투·디·두 거부 (외래어 규칙 foreign.tsv 로 대체, B-9)
+ㅌ	ㅜ	-	reject	D: 티·투·디·두 거부 (외래어 규칙 foreign.tsv 로 대체, B-9)
+ㄷ	ㅣ	-	reject	D: 티·투·디·두 거부 (외래어 규칙 foreign.tsv 로 대체, B-9)
+ㄷ	ㅜ	-	reject	D: 티·투·디·두 거부 (외래어 규칙 foreign.tsv 로 대체, B-9)
