@@ -1,0 +1,53 @@
+# UTF-8(BOM 없음), 탭 구분. '#' 주석. 첫 유효 줄은 헤더. status: confirmed / assumed / reject
+# 외래어 규칙 (B-9 승인, 부록 C 10줄 assumed) + ヴ 행 8줄 (결정 25). base 의 reject 이거나 없는 칸만 채울 수 있다 (INV-04)
+# 결정 30 (사용자 2026-12-03, confirmed): ㅖ 확장 8, 튜·듀, 쿼·궈·훠·춰, 쨔·쮸·쬬, 탸·툐·댜·됴. (촤=つぁ 보류는 아래 2026-12-05 결정으로 대체)
+# 사용자 2026-12-05 (confirmed): 트=とぅ 드=どぅ (R-2), 촤=ちゅぁ (R-5. ㅊ+ㅗ 중간 단계는 조합기가 처리)
+# 티 투 디 두 셰 쳬 졔 콰 과 화. 결정 29 (사용자 2026-12-03, confirmed): 뺘=ヴゃ 뾰=ヴょ 채·체=ちぇ 예=いぇ. ヴ 는 가타카나 직출력 [임시, A-36].
+onset	vowel	kana	status
+ㅌ	ㅣ	てぃ	assumed
+ㅌ	ㅜ	とぅ	assumed
+ㄷ	ㅣ	でぃ	assumed
+ㄷ	ㅜ	どぅ	assumed
+ㅅ	ㅖ	しぇ	assumed
+ㅊ	ㅖ	ちぇ	assumed
+ㅈ	ㅖ	じぇ	assumed
+ㅋ	ㅘ	くぁ	assumed
+ㄱ	ㅘ	ぐぁ	assumed
+ㅎ	ㅘ	ふぁ	assumed
+ㅃ	ㅜ	ヴ	confirmed
+ㅃ	ㅡ	ヴ	confirmed
+ㅃ	ㅏ	ヴぁ	assumed
+ㅃ	ㅣ	ヴぃ	assumed
+ㅃ	ㅔ	ヴぇ	assumed
+ㅃ	ㅐ	ヴぇ	assumed
+ㅃ	ㅗ	ヴぉ	assumed
+ㅃ	ㅠ	ヴゅ	assumed
+ㅃ	ㅑ	ヴゃ	confirmed
+ㅃ	ㅛ	ヴょ	confirmed
+ㅊ	ㅐ	ちぇ	confirmed
+ㅊ	ㅔ	ちぇ	confirmed
+ㅇ	ㅖ	いぇ	confirmed
+ㅋ	ㅖ	きぇ	confirmed
+ㄴ	ㅖ	にぇ	confirmed
+ㅎ	ㅖ	ひぇ	confirmed
+ㅁ	ㅖ	みぇ	confirmed
+ㄹ	ㅖ	りぇ	confirmed
+ㅂ	ㅖ	びぇ	confirmed
+ㅍ	ㅖ	ぴぇ	confirmed
+ㄱ	ㅖ	ぎぇ	confirmed
+ㅌ	ㅠ	てゅ	confirmed
+ㄷ	ㅠ	でゅ	confirmed
+ㅋ	ㅝ	くぉ	confirmed
+ㄱ	ㅝ	ぐぉ	confirmed
+ㅎ	ㅝ	ふぉ	confirmed
+ㅊ	ㅝ	つぉ	confirmed
+ㅉ	ㅑ	ぢゃ	confirmed
+ㅉ	ㅠ	ぢゅ	confirmed
+ㅉ	ㅛ	ぢょ	confirmed
+ㅌ	ㅑ	てゃ	confirmed
+ㅌ	ㅛ	てょ	confirmed
+ㄷ	ㅑ	でゃ	confirmed
+ㄷ	ㅛ	でょ	confirmed
+ㅌ	ㅡ	とぅ	confirmed
+ㄷ	ㅡ	どぅ	confirmed
+ㅊ	ㅘ	ちゅぁ	confirmed

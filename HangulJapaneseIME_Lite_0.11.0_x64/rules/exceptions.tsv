@@ -1,0 +1,4 @@
+# UTF-8(BOM 없음), 탭 구분. '#' 주석. 첫 유효 줄은 헤더. status: confirmed / assumed / reject
+# input: 조합기가 만든 음절열 (ㅇ 초성 블록은 완성 음절, 초성 없는 모음 블록은 모음 자모). [A-12]
+input	kana	status
+오네에상	おねえさん	assumed

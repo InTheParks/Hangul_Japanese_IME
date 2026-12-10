@@ -1,0 +1,16 @@
+# UTF-8(BOM 없음), 탭 구분. '#' 주석. 첫 유효 줄은 헤더. status: confirmed / assumed / reject
+# 촉음 (R-3, 사용자 2026-12-05): 받침과 다음 초성이 같은 자음일 때만 っ. 11줄. ㅉㅉ 는 넣지 않는다.
+# 입력 끝·구두점 앞의 っ 도 같은 자음 두 번이어야 한다 (받침 하나는 대기 자모).
+# 이전의 서로 다른 자음 조합 60줄(결정 21, 26)과 '입력 끝 っ 허용'은 이 규칙으로 대체되었다.
+final	next_onset	status
+ㄱ	ㄱ	confirmed
+ㅂ	ㅂ	confirmed
+ㅅ	ㅅ	confirmed
+ㄷ	ㄷ	confirmed
+ㅋ	ㅋ	confirmed
+ㅍ	ㅍ	confirmed
+ㅌ	ㅌ	confirmed
+ㅈ	ㅈ	confirmed
+ㅊ	ㅊ	confirmed
+ㅎ	ㅎ	confirmed
+ㄹ	ㄹ	confirmed

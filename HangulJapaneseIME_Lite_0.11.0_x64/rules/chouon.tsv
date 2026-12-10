@@ -1,0 +1,12 @@
+# UTF-8(BOM 없음), 탭 구분. '#' 주석. 첫 유효 줄은 헤더. status: confirmed / assumed / reject
+# 장음은 초성 없는 낱자 모음에만 적용 (결정 19). trigger_vowels 는 쉼표 구분(공백 없음). ㅜ=ㅡ (결정 15)
+prev_row	trigger_vowels	out	status
+o	ㅗ	う	confirmed
+e	ㅔ	い	confirmed
+e	ㅐ	い	assumed
+u	ㅜ,ㅡ,ㅠ	う	confirmed
+yo	ㅛ,ㅗ	う	confirmed
+yu	ㅠ,ㅜ,ㅡ	う	confirmed
+ya	ㅑ,ㅏ	あ	assumed
+a	ㅏ	あ	assumed
+i	ㅣ	い	assumed

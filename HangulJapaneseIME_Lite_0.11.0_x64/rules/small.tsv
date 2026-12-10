@@ -1,0 +1,14 @@
+# UTF-8(BOM 없음), 탭 구분. '#' 주석. 첫 유효 줄은 헤더. status: confirmed / assumed / reject
+# Shift+모음 = 작은 가나 (결정 24). 작은 가나 단독 출력이 허용되는 유일한 파일
+# ㅓ 는 제외 (R-4, 사용자 2026-12-05). 받침 대기 중의 Shift 모음은 작은 가나가 아니다 (R-3, R-6, 조합기)
+vowel	kana	status
+ㅏ	ぁ	confirmed
+ㅣ	ぃ	confirmed
+ㅜ	ぅ	confirmed
+ㅡ	ぅ	confirmed
+ㅖ	ぇ	confirmed
+ㅒ	ぇ	confirmed
+ㅗ	ぉ	confirmed
+ㅑ	ゃ	confirmed
+ㅠ	ゅ	confirmed
+ㅛ	ょ	confirmed

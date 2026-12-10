@@ -1,8 +1,7 @@
-[install] 2026-12-08  0:13:27.49 
+[install] 2026-12-10 19:12:14.64 
 unregister previous exit=0 
 processed file: C:\Program Files\HangulJapaneseIME
 Successfully processed 1 files; Failed processing 0 files
-copy failed. rename old DLL: HangulJapaneseIME.dll.old14058 
 dll copied 
 
 dict unchanged: base.dic 
